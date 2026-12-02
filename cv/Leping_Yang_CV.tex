@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{classic}
+\moderncvcolor{burgundy}
+\usepackage[scale=0.85]{geometry}
+\usepackage{enumitem}
+\usepackage{needspace}
+\setlist[itemize]{nosep,leftmargin=1.4em,topsep=0.2em}
+
+\name{Leping}{Yang}
+\title{Ph.D. Candidate, Computer Science}
+\address{Shanghai / Hangzhou, China}{}{}
+\phone[mobile]{+86~138-5589-5888}
+\email{y.jerry@sjtu.edu.cn}
+\homepage{y-jerry-3988.github.io}
+
+\begin{document}
+\makecvtitle
+
+\section{Summary}
+\cvlistitem{B.Eng. in Computer Science, IEEE Honor Class, SEIEE, Shanghai Jiao Tong University (SJTU).}
+\cvlistitem{M.S. in Computer Science, SJTU (2022--2024); transitioned to the Ph.D. program in the second year under Prof.~Guangtao Xue.}
+\cvlistitem{Ph.D. candidate in Computer Science, SJTU (2024--present), co-advised by Prof.~Guangtao Xue and Assoc.~Prof.~Erci Xu.}
+\cvlistitem{Research: intelligent storage system optimization and design; online / offline LLM inference analysis and scheduling; Agent workload analysis and inference optimization.}
+
+\section{Education}
+\cventry{Sep 2018 -- Jun 2022}{B.Eng. in Computer Science and Technology (IEEE Honor Class)}{Shanghai Jiao Tong University, SEIEE}{Shanghai}{}{
+\begin{itemize}
+  \item Core-course rank 54/133; weighted average 86.93/100.
+  \item Coursework: Programming, Data Structures, Computer Networks, Algorithm Design \& Analysis, Artificial Intelligence, Machine Learning.
+\end{itemize}}
+\cventry{Sep 2022 -- Jun 2024}{M.S. in Computer Science and Technology}{Shanghai Jiao Tong University, SEIEE}{Shanghai}{}{
+\begin{itemize}
+  \item Advisor: Prof.~Guangtao Xue. Graduate GPA 3.82/4.0.
+  \item Coursework: Neural Network Theory \& Applications (A+), Blockchain (A+), Big-Data Algorithm Design \& Analysis (A+), Computational Complexity (A).
+  \item Research: multi-channel convolutional neural networks; remote acoustic attacks on speech-recognition systems; multi-channel time-series analysis.
+\end{itemize}}
+\cventry{Sep 2024 -- present}{Ph.D. in Computer Science and Technology}{Shanghai Jiao Tong University, School of Computer Science}{Shanghai}{}{
+\begin{itemize}
+  \item Co-advised by Prof.~Guangtao Xue and Assoc.~Prof.~Erci Xu.
+  \item Research rotations: Alibaba Cloud EBS (I/O tail-latency prediction); Alibaba Cloud local storage (low-latency architecture, hybrid local/cloud framework, cache-aware I/O steering and scheduling); Alibaba Bailian inference platform (offline KV-cache utilization and throughput, online--offline co-location, Agent workload optimization).
+\end{itemize}}
+
+\Needspace{12\baselineskip}
+\section{Research Experience}
+\cventry{Aug 2024 -- Sep 2025}{Hybrid Local--Cloud Intelligent Storage Framework}{Research Intern, Alibaba Innovative Research (AIR) Program, Alibaba Cloud Local Storage}{Shanghai / Hangzhou}{}{
+\begin{itemize}
+  \item Analyzed three generations of Alibaba Cloud local-storage architecture; built a low-latency, highly available, elastic ephemeral-disk framework combining high-performance local disks, ML-driven cache / data scheduling, and an EBS cloud-disk backend.
+  \item Designed a tiered local-disk + machine-learning + cloud-backend storage structure with ML-based I/O admission and data promotion, deployed as user-space modules on the existing Alibaba Cloud storage stack; supports diverse cache and backend media.
+  \item Outcomes: production-code proof of concept with full benchmark validation; first-author paper at USENIX FAST '26 (acceptance rate 17.4\%) winning the Erik Riedel Best Paper Award; invited journal version in ACM Transactions on Storage (Cloud Local Storage Goes Elastic: From Hardware Offloading to Hybrid Architecture).
+\end{itemize}}
+\cventry{Oct 2025 -- Oct 2026}{Offline LLM Inference Optimization \& Online--Offline Co-location}{Research Intern, Alibaba Bailian Inference Platform}{Hangzhou}{}{
+\begin{itemize}
+  \item Characterized offline inference task patterns and user-request behavior on Alibaba's production LLM serving stack; designed data structures raising offline KV-cache hit rate and throughput.
+  \item Co-located offline batches with online serving to fill online inference ``bubbles'', improving overall cluster utilization via bubble-preemptive hybrid deployment.
+  \item Outcomes: first-author paper at ACM SIGOPS SOSP '26 (acceptance rate 15.9\%): Batched in Back: Characterizing and Optimizing Offline LLM Inference in Production with ACDC.
+\end{itemize}}
+\cventry{Apr 2026 -- present}{Agent Workload Analysis \& Inference Efficiency / Cost Optimization}{Research Intern, Alibaba Bailian Inference Platform}{Hangzhou}{}{
+\begin{itemize}
+  \item Analyzed massive enterprise Agent sessions to distinguish Agent workloads from conversational inference in session structure, request-arrival patterns, and context reuse.
+  \item Optimized Agent inference scheduling across time, compute, and storage: traffic staggering, inter-session compute allocation, and ultra-long-context management in inference clusters.
+  \item Outcomes: first-author manuscript under submission at USENIX NSDI '27.
+\end{itemize}}
+
+\section{Honors \& Awards}
+\cvitem{Sep 2026}{National Scholarship for Doctoral Students}
+\cvitem{Aug 2026}{Huawei 2025 Olympus Pioneer Award}
+\cvitem{Jun 2026}{Outstanding Youth Paper Award, World Artificial Intelligence Conference (WAIC)}
+\cvitem{Feb 2026}{Erik Riedel Best Paper Award, USENIX FAST '26}
+\cvitem{Jun 2022}{Outstanding Undergraduate Thesis Award, Dept. of Computer Science, SJTU}
+\cvitem{2018 -- 2019}{SEIEE Undergraduate Scholarship, SJTU}
+
+\section{Skills}
+\cvitem{Programming}{C, C++, Python.}
+\cvitem{Languages}{English (CET-4: 600; CET-6: 593); Mandarin (native).}
+
+\end{document}

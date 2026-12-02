@@ -41,6 +41,10 @@
                         <i class="fab fa-github"></i>
                         <a href="https://github.com/Y-Jerry-3988" target="_blank" rel="noopener">GitHub</a>
                     </li>
+                    <li>
+                        <i class="fas fa-file-alt"></i>
+                        <a href="/cv/Leping_Yang_CV.pdf" target="_blank" rel="noopener">CV</a>
+                    </li>
                 </ul>
             </div>
             <div class="hero-photo">
@@ -75,7 +79,7 @@
                 <a href="https://www.usenix.org/conference/fast26/presentation/yang" target="_blank" rel="noopener">
                     <em>Here, There and Everywhere</em>
                 </a>
-                received the <strong>Best Paper Award</strong> at
+                received the <strong>Erik Riedel Best Paper Award</strong> at
                 <strong>USENIX FAST 2026</strong>.
             </p>
         </section>
@@ -95,16 +99,16 @@
             <h2>News</h2>
             <ul class="news-list">
                 <li>
-                    <span class="date">Aug 2026</span>
-                    <span>Our paper <em>Cloud Local Storage Goes Elastic: From Hardware Offloading to Hybrid Architecture</em> has been accepted to <strong>ACM Transactions on Storage (TOS)</strong>.</span>
+                    <span class="date">Nov 2026</span>
+                    <span>Our paper <em>Cloud Local Storage Goes Elastic: From Hardware Offloading to Hybrid Architecture</em> has been published in <strong>ACM Transactions on Storage (TOS)</strong>.</span>
                 </li>
                 <li>
-                    <span class="date">Jul 2026</span>
-                    <span>Our paper <em>Batched in Back: Characterizing and Optimizing Offline LLM Inference in Production with ACDC</em> has been accepted to <strong>ACM SOSP 2026</strong>.</span>
+                    <span class="date">Sep 2026</span>
+                    <span>Our paper <em>Batched in Back: Characterizing and Optimizing Offline LLM Inference in Production with ACDC</em> has been published in <strong>ACM SOSP 2026</strong>.</span>
                 </li>
                 <li>
                     <span class="date">Feb 2026</span>
-                    <span>Our paper <em>Here, There and Everywhere: The Past, the Present and the Future of Local Storage in Cloud</em> received the <strong>Best Paper Award</strong> at USENIX FAST 2026.</span>
+                    <span>Our paper <em>Here, There and Everywhere: The Past, the Present and the Future of Local Storage in Cloud</em> received the <strong>Erik Riedel Best Paper Award</strong> at USENIX FAST 2026.</span>
                 </li>
             </ul>
         </section>
@@ -121,6 +125,41 @@
             <ol class="pub-list">
                 <li class="pub-item">
                     <div class="pub-title">
+                        Cloud Local Storage Goes Elastic: From Hardware Offloading to Hybrid Architecture
+                    </div>
+                    <div class="pub-authors">
+                        Erci Xu, <strong>Leping Yang</strong>, Yanbo Zhou, Gong Zeng, Li Zhang, Saisai Zhang,
+                        Ruilin Wu, Chaoyang Sun, Shiyi Luo, Wenrui Li, Keqiang Niu, Xiaolu Zhang,
+                        Junping Wu, Jiaji Zhu, Jiesheng Wu, Mariusz Barczak, Wayne Gao, Ruiming Lu,
+                        Guangtao Xue.
+                    </div>
+                    <div class="pub-venue">
+                        <em>ACM Transactions on Storage (TOS)</em>, 2026.
+                    </div>
+                    <div class="pub-links">
+                        <a href="https://doi.org/10.1145/3840399" target="_blank" rel="noopener">[ACM]</a>
+                    </div>
+                </li>
+
+                <li class="pub-item">
+                    <div class="pub-title">
+                        Batched in Back: Characterizing and Optimizing Offline LLM Inference in Production with ACDC
+                    </div>
+                    <div class="pub-authors">
+                        <strong>Leping Yang</strong>, Xue Li, Kun Qian, Erci Xu, Mingzhen Han, Haoran Zhu,
+                        Tao He, Zuolong Yin, Ennan Zhai, Wenyuan Yu, Jingren Zhou, Guangtao Xue.
+                    </div>
+                    <div class="pub-venue">
+                        <em>32nd ACM Symposium on Operating Systems Principles (SOSP '26)</em>, 2026.
+                    </div>
+                    <div class="pub-links">
+                        <a href="https://doi.org/10.1145/3830418.3843877" target="_blank" rel="noopener">[ACM]</a>
+                        <a href="https://giorgioercixu.github.io/static/papers/sosp26-acdc.pdf" target="_blank" rel="noopener">[PDF]</a>
+                    </div>
+                </li>
+
+                <li class="pub-item">
+                    <div class="pub-title">
                         Here, There and Everywhere: The Past, the Present and the Future of Local Storage in Cloud
                     </div>
                     <div class="pub-authors">
@@ -131,7 +170,7 @@
                     </div>
                     <div class="pub-venue">
                         <em>24th USENIX Conference on File and Storage Technologies (FAST '26)</em>, 2026.
-                        <span class="award">Best Paper Award</span>
+                        <span class="award">Erik Riedel Best Paper Award</span>
                     </div>
                     <div class="pub-links">
                         <a href="https://www.usenix.org/conference/fast26/presentation/yang" target="_blank" rel="noopener">[USENIX]</a>
@@ -174,6 +213,64 @@
             </ol>
         </section>
 
+        <!-- ===================== Research Experience ===================== -->
+        <section id="experience">
+            <h2>Research Experience</h2>
+            <div class="exp-list">
+                <article class="exp-item">
+                    <div class="exp-head">
+                        <h3>Hybrid Local–Cloud Intelligent Storage Framework</h3>
+                        <span class="exp-date">Aug 2024 – Sep 2025</span>
+                    </div>
+                    <p class="exp-org">Research Intern, Alibaba Innovative Research (AIR) Program · Alibaba Cloud Local Storage · Shanghai / Hangzhou</p>
+                    <ul class="exp-points">
+                        <li>Analyzed three generations of Alibaba Cloud local-storage architecture and built a low-latency, highly available, elastic ephemeral-disk framework combining high-performance local disks, ML-driven cache / data scheduling, and an EBS cloud-disk backend.</li>
+                        <li>Designed a tiered local-disk + machine-learning + cloud-backend storage structure with ML-based I/O admission and data promotion, deployed as user-space modules on the existing Alibaba Cloud storage stack.</li>
+                        <li>Delivered a production-code proof of concept with full benchmark validation; first-author paper at <strong>USENIX FAST '26</strong> (17.4% acceptance) winning the <strong>Erik Riedel Best Paper Award</strong>, plus an invited journal version in <strong>ACM Transactions on Storage</strong>.</li>
+                    </ul>
+                </article>
+
+                <article class="exp-item">
+                    <div class="exp-head">
+                        <h3>Offline LLM Inference Optimization &amp; Online–Offline Co-location</h3>
+                        <span class="exp-date">Oct 2025 – Oct 2026</span>
+                    </div>
+                    <p class="exp-org">Research Intern · Alibaba Bailian Inference Platform · Hangzhou</p>
+                    <ul class="exp-points">
+                        <li>Characterized offline inference task patterns and user-request behavior on Alibaba's production LLM serving stack; designed data structures that raise offline KV-cache hit rate and throughput.</li>
+                        <li>Co-located offline batches with online serving to fill online inference "bubbles", improving overall cluster utilization through bubble-preemptive hybrid deployment.</li>
+                        <li>First-author paper at <strong>ACM SOSP '26</strong> (15.9% acceptance): <em>Batched in Back: Characterizing and Optimizing Offline LLM Inference in Production with ACDC</em>.</li>
+                    </ul>
+                </article>
+
+                <article class="exp-item">
+                    <div class="exp-head">
+                        <h3>Agent Workload Analysis &amp; Inference Efficiency / Cost Optimization</h3>
+                        <span class="exp-date">Apr 2026 – Present</span>
+                    </div>
+                    <p class="exp-org">Research Intern · Alibaba Bailian Inference Platform · Hangzhou</p>
+                    <ul class="exp-points">
+                        <li>Analyzed massive enterprise Agent sessions to distinguish Agent workloads from traditional conversational inference in session structure, request-arrival patterns, and context reuse.</li>
+                        <li>Optimized Agent inference scheduling across time, compute, and storage — addressing traffic staggering, inter-session compute allocation, and ultra-long-context management in inference clusters.</li>
+                        <li>First-author manuscript under submission at <strong>USENIX NSDI '27</strong>.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===================== Honors & Awards ===================== -->
+        <section id="honors">
+            <h2>Honors &amp; Awards</h2>
+            <ul class="honor-list">
+                <li><span class="honor-name">National Scholarship for Doctoral Students</span><span class="honor-date">Sep 2026</span></li>
+                <li><span class="honor-name">Huawei 2025 Olympus Pioneer Award</span><span class="honor-date">Aug 2026</span></li>
+                <li><span class="honor-name">Outstanding Youth Paper Award, World Artificial Intelligence Conference (WAIC)</span><span class="honor-date">Jun 2026</span></li>
+                <li><span class="honor-name">Erik Riedel Best Paper Award, USENIX FAST '26</span><span class="honor-date">Feb 2026</span></li>
+                <li><span class="honor-name">Outstanding Undergraduate Thesis Award, Dept. of Computer Science, SJTU</span><span class="honor-date">Jun 2022</span></li>
+                <li><span class="honor-name">SEIEE Undergraduate Scholarship, SJTU</span><span class="honor-date">2018 – 2019</span></li>
+            </ul>
+        </section>
+
         <!-- ===================== Contact ===================== -->
         <section id="contact">
             <h2>Contact</h2>
@@ -181,6 +278,7 @@
                 Feel free to reach out via
                 <a href="mailto:y.jerry@sjtu.edu.cn">email</a>
                 for research discussions, collaborations, or anything cool about storage and LLM systems.
+                A full <a href="/cv/Leping_Yang_CV.pdf" target="_blank" rel="noopener">Curriculum Vitae (PDF)</a> is also available.
             </p>
         </section>
     </main>
@@ -188,7 +286,7 @@
     <footer class="site-footer">
         <div class="footer-wrap">
             <span>&copy; 2026 Leping Yang.</span>
-            <span>Last updated: Jul 2026.</span>
+            <span>Last updated: Dec 2026.</span>
         </div>
     </footer>
 </body>
